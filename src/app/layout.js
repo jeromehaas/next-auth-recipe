@@ -1,7 +1,7 @@
-import { Inter } from 'next/font/google'
-import './globals.css'
-
-const inter = Inter({ subsets: ['latin'] })
+// IMPORTS
+import 'styles/main.scss'
+import Page from 'components/04-layouts/page/page.jsx';
+import { ToastContainer, Slide } from 'react-toastify';
 
 export const metadata = {
   title: 'Create Next App',
@@ -10,8 +10,9 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body className={inter.className}>{children}</body>
-    </html>
+    <Page>
+				{children}
+				<ToastContainer position="top-right" autoClose={3000} hideProgressBar newestOnTop={false} closeButton={ false } transition={ Slide } style={{ color: '#000000' }} />
+    </Page>
   )
 }

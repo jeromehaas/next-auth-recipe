@@ -1,0 +1,28 @@
+@import 'styles/configs/variables.scss';
+.input {
+	margin-bottom: 16px;
+	display: flex;
+	flex-direction: column;
+
+	&__label {
+		display: block;
+		margin-bottom: 4px;
+		width: 100%;
+	}
+
+	&__field, 
+	&__fake-field {
+		padding: 8px;
+		border-radius: 4px;
+		border: 1px solid $grey-40;
+		outline: none;
+		margin-bottom: 8px;
+		min-height: 24px;
+
+		&:active, 
+		&:focus {
+			box-shadow: 0px 0px 4px 2px $blue-40;
+		}
+	}
+
+}

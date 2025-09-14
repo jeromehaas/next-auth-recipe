@@ -1,0 +1,26 @@
+@import 'styles/configs/variables.scss';
+
+h1, h2, h3, h4, h5, h6, p, li, td, label, button, a {
+	color: $grey-100;
+}
+
+.button {
+	padding: 8px 16px;
+	outline: none;
+	border: none;
+	border-radius: 4px;
+	color: $white-100;
+	cursor: pointer;
+	background-color: $blue-80;
+
+	&--disabled {
+		opacity: 0.5;
+	}
+
+}
+
+a {
+	text-decoration: none;
+	color: $blue-80;
+}
+
